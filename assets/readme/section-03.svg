@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="title desc">
+  <title id="title">03 · TOOLBOX · 我的工具箱</title>
+  <desc id="desc">我的工具箱：顺手就留下，不顺手就换掉</desc>
+  <defs>
+    <pattern id="dots-03" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#F7E7F1"/>
+    </pattern>
+    <pattern id="tape-03" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#F6D9E4"/>
+      <path d="M0 0v9" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="4"/>
+    </pattern>
+    <clipPath id="frame-03"><rect width="1200" height="150" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame-03)">
+    <rect width="1200" height="150" rx="22" fill="#ECE2EB"/>
+    <rect width="1200" height="150" rx="22" fill="url(#dots-03)"/>
+    <circle cx="1130" cy="20" r="90" fill="#F6D9E4" fill-opacity=".4"/>
+    <g transform="translate(-16 2) rotate(-26 76 16)">
+      <rect width="152" height="32" fill="url(#tape-03)" opacity=".8"/>
+    </g>
+    <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans CJK SC',sans-serif">
+      <text x="54" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,'Noto Sans Mono CJK SC',monospace" font-size="15" letter-spacing="2.4" fill="#8D7C93">03 · TOOLBOX</text>
+      <rect x="54" y="52" width="42" height="5" rx="2.5" fill="#E79AB8"/>
+      <text x="54" y="106" font-size="40" font-weight="780" letter-spacing="1" fill="#43364A">我的工具箱</text>
+      <text x="54" y="136" font-size="18" font-weight="520" fill="#8D7C93">顺手就留下，不顺手就换掉</text>
+      <text x="1152" y="126" font-size="62" font-weight="820" fill="#C9AFD6" fill-opacity=".55" text-anchor="end">03</text>
+    </g>
+    <g transform="translate(1030 30)"><path d="M9.3 -17.7A20 20 0 1 0 9.3 17.7A17.7 17.7 0 0 1 9.3 -17.7Z" fill="#B98FD0" fill-opacity=".7"/></g>
+  </g>
+</svg>
