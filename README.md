@@ -50,6 +50,16 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FYangZiyueZY%2FYangZiyueZY%2Fmain%2Fassets%2Freadme%2Fcontrib-stats.json&query=%24.additionsDisplay&label=ADDED&style=flat-square&color=E79AB8&labelColor=ECE2EB" alt="累计新增的代码行数">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FYangZiyueZY%2FYangZiyueZY%2Fmain%2Fassets%2Freadme%2Fcontrib-stats.json&query=%24.deletionsDisplay&label=DELETED&style=flat-square&color=E79AB8&labelColor=ECE2EB" alt="累计删除的代码行数">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FYangZiyueZY%2FYangZiyueZY%2Fmain%2Fassets%2Freadme%2Fcontrib-stats.json&query=%24.changedDisplay&label=CHANGED&style=flat-square&color=E79AB8&labelColor=ECE2EB" alt="累计改动的代码行数（新增 + 删除）">
+</p>
+
+<p align="center">
+  <sub>代码行数来自我名下公开仓库里的本人提交（GitHub 贡献者统计，含生成文件）· 改一行会同时记一次新增和删除，所以 CHANGED = ADDED + DELETED · 每小时自动刷新</sub>
+</p>
+
+<p align="center">
   <img src="./assets/readme/section-04.svg" width="100%" alt="04 联系我：有话直说，我看到会回">
 </p>
 
