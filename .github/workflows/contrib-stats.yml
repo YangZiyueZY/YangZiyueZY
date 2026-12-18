@@ -2,8 +2,8 @@ name: 更新代码贡献统计
 
 on:
   schedule:
-    # 每小时第 17 分钟跑一次，避开整点高峰；GitHub 的定时任务偶尔会排队延迟。
-    - cron: '17 * * * *'
+    # 每 15 分钟跑一次（避开整点，取第 7/22/37/52 分）；GitHub 的定时任务偶尔会排队延迟。
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     paths:

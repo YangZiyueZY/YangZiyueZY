@@ -56,7 +56,7 @@
 </p>
 
 <p align="center">
-  <sub>代码行数来自我名下公开仓库里的本人提交（GitHub 贡献者统计，含生成文件）· 改一行会同时记一次新增和删除，所以 CHANGED = ADDED + DELETED · 每小时自动刷新</sub>
+  <sub>代码行数来自我名下公开仓库里的本人提交（GitHub 贡献者统计，含生成文件）· 改一行会同时记一次新增和删除，所以 CHANGED = ADDED + DELETED · 每 15 分钟自动刷新</sub>
 </p>
 
 <p align="center">
